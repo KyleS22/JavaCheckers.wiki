@@ -16,6 +16,14 @@ A move will be representative of a user's choice to move a piece, in the form of
 The user will represent the users in-game name and which pieces they are controlling.
 
 # View
+The view will contain all GUI classes for the game.
 
+## LobbyView
+The lobby view will be a screen where the user can see other online users, and send and receive invites to games.
+
+## GameView
+The game view will be the screen that allows the user to play the game by moving pieces and submitting their moves.
 
 # Controller
+
+The controller will be a class that sits in between the View and the Model to allow them to communicate and to control the logic of the application, as well as dealing with network communication.
