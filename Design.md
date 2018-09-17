@@ -3,6 +3,8 @@ The Checkers game will use a Model View Controller architecture
 # Model
 The model will contain classes that represent the game state:
 
+![Model Diagram](https://github.com/KyleS22/JavaCheckers/blob/master/doc/Model.png)
+
 ## Board
 The board will be responsible for holding the active pieces in the game, and moving pieces to different spaces, as well as communicating with the view which spaces are selected or able to be selected.
 
