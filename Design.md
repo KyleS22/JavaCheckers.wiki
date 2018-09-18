@@ -20,6 +20,8 @@ The user will represent the users in-game name and which pieces they are control
 # View
 The view will contain all GUI classes for the game.
 
+![View Diagram](https://github.com/KyleS22/JavaCheckers/blob/master/doc/View.png)
+
 ## LobbyView
 The lobby view will be a screen where the user can see other online users, and send and receive invites to games.
 
@@ -29,3 +31,5 @@ The game view will be the screen that allows the user to play the game by moving
 # Controller
 
 The controller will be a class that sits in between the View and the Model to allow them to communicate and to control the logic of the application, as well as dealing with network communication.
+
+![Controller Diagram](https://github.com/KyleS22/JavaCheckers/blob/master/doc/Controller.png)
